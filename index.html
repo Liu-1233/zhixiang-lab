@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fafbf8">
+<title>知象实验室 · 互动数学与物理实验</title>
+<meta name="description" content="动手接电路、转动偏振片、拼出勾股定理。12 个免费的初高中物理与数学互动实验，适合在家探索和课堂演示。">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a class="brand" href="./" aria-label="知象实验室首页"><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#076c5c" rx="13"/><g transform="translate(22 22)" fill="none" stroke="#effff7" stroke-width="1.9"><ellipse rx="16.8" ry="6" transform="rotate(46)"/><ellipse rx="16.8" ry="6" transform="rotate(-46)"/></g><circle cx="22" cy="22" r="3.7" fill="#ffd07b"/><circle cx="33" cy="10.5" r="2.6" fill="white"/></svg><span>知象实验室</span></a>
+<nav><a href="#experiments">实验库</a><a href="lab.html#catalog">教材目录</a><a href="lab.html#mine">我的实验</a></nav>
+<button class="feedback"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 18H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 4Z"/><path d="M7 9h10M7 13h6"/></svg>提建议</button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="eyebrow"><span></span> 初高中物理与数学 &nbsp; / &nbsp; 免费开放</div>
+<h1>把课本里的实验，<br><em>亲手做一遍</em>。</h1>
+<p>在家和孩子一起猜结果，在课堂上动手验证。<br>调一调参数，看看变化，再试着讲出原因。</p>
+<div class="actions"><a class="primary" href="lab.html#circuit/paths">进入电路工坊 <span>→</span></a><a href="#experiments">全部实验 ↓</a></div>
+</div>
+<div><div class="board">
+<div class="boardTitle"><b>关掉一盏，另一盏还会亮吗？</b><span>并联电路</span></div>
+<div class="bench">
+<svg role="img" aria-label="3 伏理想电源，两条并联支路各有一个开关和一个 10 欧姆灯泡，亮点表示电流方向" viewBox="0 -17 540 268">
+<defs>
+ <linearGradient id="cell"><stop stop-color="#b5622e"/><stop offset=".27" stop-color="#ffdc9a"/><stop offset=".65" stop-color="#f09a4a"/><stop offset="1" stop-color="#9a421e"/></linearGradient>
+ <linearGradient id="body"><stop stop-color="#162739"/><stop offset=".33" stop-color="#486176"/><stop offset="1" stop-color="#0b1827"/></linearGradient>
+ <linearGradient id="chrome"><stop stop-color="#5a7784"/><stop offset=".33" stop-color="#f0fbff"/><stop offset="1" stop-color="#435d6a"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fff8b0"/><stop offset=".28" stop-color="#ffbf3c" stop-opacity=".63"/><stop offset="1" stop-color="#ff9617" stop-opacity="0"/></radialGradient>
+ <g id="bulb">
+  <circle r="70" cy="-24" fill="url(#halo)" class="halo"/>
+  <path d="M-14 -1C-14-13-27-14-27-34a27 27 0 1 1 54 0C27-14 14-13 14-1Z" fill="currentColor" fill-opacity=".72" stroke="currentColor" stroke-width="2"/>
+  <path d="M-18-37Q-17-48-7-52" stroke="#fff" opacity=".85" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M-6 0L-10-31 0-24 10-31 6 0" fill="none" stroke="white" stroke-width="2"/>
+  <rect x="-16" y="-2" width="32" height="18" rx="5" fill="url(#chrome)"/>
+  <path d="M-16 4h32m-32 6h32" stroke="#172d41" stroke-width="2"/>
+  <rect x="-29" y="15" width="58" height="9" rx="4" fill="#061726" stroke="#6f8fa3"/>
+ </g>
+ <g id="switch">
+  <rect x="-13" y="-13" rx="9" width="90" height="26" fill="#0a1b2b" stroke="#527184"/>
+  <g class="arm"><path d="M0 0H64" stroke="#ffcf87" stroke-width="7" stroke-linecap="round"/><rect x="33" y="-9" rx="6" width="36" height="16" fill="#ed794b" stroke="#ffbd96" stroke-width="2"/></g>
+  <g fill="#163044" stroke="#ffe5b3" stroke-width="4"><circle r="6"/><circle cx="64" r="6"/></g>
+ </g>
+</defs>
+<g class="mainWire">
+ <path class="wire" d="M54 76V45Q54 30 69 30H122V76M466 76V233H69Q54 233 54 218V168"/>
+ <path class="dots" d="M54 76V45Q54 30 69 30H122V76M466 181V233H69Q54 233 54 218V168"/>
+</g>
+<g transform="translate(54 116)">
+ <rect x="-8" y="-49" width="16" height="12" rx="3" fill="url(#chrome)"/>
+ <rect x="-21" y="-42" width="42" height="96" rx="6" fill="url(#cell)"/>
+ <path fill="url(#body)" d="M-21-16H21V49Q21 53 16 53H-16Q-21 53-21 49Z"/>
+ <g fill="white" font-size="17" text-anchor="middle" font-weight="700"><text y="-22" fill="#64310d">+</text><text y="18">3 V</text><text y="45">−</text></g>
+</g>
+<g id="branchA">
+ <path class="wire" d="M122 76H191M255 76H323M377 76H466"/>
+ <path class="dots" d="M122 76H191M255 76H323M377 76H466V181"/>
+ <use href="#switch" x="191" y="76"/><use href="#bulb" x="350" y="58"/>
+ <text x="413" y="61">灯 A</text>
+</g>
+<g id="branchB">
+ <path class="wire" d="M122 76V181H191M255 181H323M377 181H466"/>
+ <path class="dots" d="M122 76V181H191M255 181H323M377 181H466"/>
+ <use href="#switch" x="191" y="181"/><use href="#bulb" x="350" y="163"/>
+ <text x="413" y="166">灯 B</text>
+</g>
+<g fill="#beffed" stroke="#31576b" stroke-width="2"><circle cx="122" cy="76" r="6"/><circle cx="466" cy="181" r="6"/></g>
+</svg>
+<button id="A" aria-label="开关 A" aria-pressed="true">断开 A</button>
+<button id="B" aria-label="开关 B" aria-pressed="true">断开 B</button>
+</div>
+<div class="meter" aria-live="polite"><span id="hint">点一下开关，观察电流和灯泡。</span><span>总电流 <strong id="amps">0.60 A</strong></span></div>
+</div><p class="note" style="font-size:12px;text-align:center;margin-top:8px">示意模型采用 3 V 理想电源，每灯 10 Ω。工坊还会计入内阻。</p></div>
+</section>
+<section id="experiments">
+<div class="row"><h2>实验库 <small>12</small></h2>
+<label class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" aria-label="搜索实验或知识点" placeholder="搜索实验或知识点"></label></div>
+<div class="filters"><button aria-pressed="true">全部</button><button>初中物理</button><button>高中物理</button><button>初中数学</button><button>高中数学</button></div>
+<div class="cards"><a class="card" href="lab.html#circuit/paths" data-type="初中物理" data-key="电路工坊 初中物理 九年级全一册 第十五章 电流和电路 电路连接与测量 改变接线，灯泡亮度和电表示数如何变化？ u = ir 电学 电池 串联 并联 开关 变阻器 电压表 电流表 欧姆定律 伏安法 故障 自由沙盒 线圈 电容 充放电 示波器 交流 电阻定律 电势 节点电势 多用电表 万用表 灯丝 温度 伏安特性 分流"><div class="pic"><img alt="" loading="lazy" src="covers/circuit.webp"><span>初中物理</span></div><div class="caption"><h3>电路工坊<i aria-hidden="true">↗</i></h3><p>改变接线，灯泡亮度和电表示数如何变化？</p></div></a>
+<a class="card" href="lab.html#light" data-type="高中物理" data-key="光的偏振 高中物理 选择性必修第一册 第四章 光 光的偏振 振动通过狭缝后，振幅和光强怎样变化？ i = ½ i₀ cos² θ 光学 自然光 检偏器 马吕斯 偏振片 光强 透振轴 绳波 狭缝 横波 纵波 反射光 振幅 振动 幅值 布儒斯特角"><div class="pic"><img alt="" loading="lazy" src="covers/light.webp"><span>高中物理</span></div><div class="caption"><h3>光的偏振<i aria-hidden="true">↗</i></h3><p>振动通过狭缝后，振幅和光强怎样变化？</p></div></a>
+<a class="card" href="lab.html#lever" data-type="初中物理" data-key="杠杆的平衡条件 初中物理 八年级下册 第十二章 简单机械 杠杆 一边挂两个钩码，另一边挂三个，能让杠杆水平吗？ f₁l₁ = f₂l₂ 杠杆 支点 动力臂 阻力臂 钩码 平衡 力矩"><div class="pic"><img alt="" loading="lazy" src="covers/lever.webp"><span>初中物理</span></div><div class="caption"><h3>杠杆的平衡条件<i aria-hidden="true">↗</i></h3><p>一边挂两个钩码，另一边挂三个，能让杠杆水平吗？</p></div></a>
+<a class="card" href="lab.html#proof" data-type="初中数学" data-key="勾股定理拼图 初中数学 八年级下册 第十七章 勾股定理 勾股定理的面积证明 移动四个相同的直角三角形，空出的面积会变吗？ a² + b² = c² 直角三角形 面积 斜边 勾股 拼图 赵爽"><div class="pic"><img alt="" loading="lazy" src="covers/proof.webp"><span>初中数学</span></div><div class="caption"><h3>勾股定理拼图<i aria-hidden="true">↗</i></h3><p>移动四个相同的直角三角形，空出的面积会变吗？</p></div></a>
+<a class="card" href="lab.html#lens" data-type="初中物理" data-key="凸透镜成像规律 初中物理 八年级上册 第五章 透镜及其应用 探究凸透镜成像 物体越靠近焦点，清晰的像在哪里？ 1/f = 1/u + 1/v 焦距 蜡烛 光具座 物距 光屏 实像 虚像"><div class="pic"><img alt="" loading="lazy" src="covers/lens.webp"><span>初中物理</span></div><div class="caption"><h3>凸透镜成像规律<i aria-hidden="true">↗</i></h3><p>物体越靠近焦点，清晰的像在哪里？</p></div></a>
+<a class="card" href="lab.html#force" data-type="高中物理" data-key="向心力演示器 高中物理 必修第二册 第六章 圆周运动 向心力 质量和半径相同，角速度翻倍，向心力变为几倍？ f = mω²r 塔轮 钢球 铝球 弹簧 标尺 传动 皮带 离心 角速度"><div class="pic"><img alt="" loading="lazy" src="covers/force.webp"><span>高中物理</span></div><div class="caption"><h3>向心力演示器<i aria-hidden="true">↗</i></h3><p>质量和半径相同，角速度翻倍，向心力变为几倍？</p></div></a>
+<a class="card" href="lab.html#boat" data-type="高中物理" data-key="小船过河 高中物理 必修第二册 第五章 抛体运动 运动的合成与分解 水流越快，渡河时间就一定越短吗？ v = v₁ + v₂ 速度 矢量 船头 最短时间 合速度 运动分解 水流"><div class="pic"><img alt="" loading="lazy" src="covers/boat.webp"><span>高中物理</span></div><div class="caption"><h3>小船过河<i aria-hidden="true">↗</i></h3><p>水流越快，渡河时间就一定越短吗？</p></div></a>
+<a class="card" href="lab.html#cone" data-type="高中数学" data-key="用平面截圆锥 高中数学 选择性必修第一册 第三章 圆锥曲线的方程 圆锥曲线 一张平面要倾斜多少，截线才会从椭圆变成双曲线？ e = sin θ / cos 30° 圆锥曲线 双圆锥 椭圆 离心率 截面 抛物线 双曲线 立体几何"><div class="pic"><img alt="" loading="lazy" src="covers/cone.webp"><span>高中数学</span></div><div class="caption"><h3>用平面截圆锥<i aria-hidden="true">↗</i></h3><p>一张平面要倾斜多少，截线才会从椭圆变成双曲线？</p></div></a>
+<a class="card" href="lab.html#mass" data-type="初中物理" data-key="质量的测量 初中物理 八年级上册 第六章 质量与密度 托盘天平的使用 游码为什么要先归零？ 质量 = 砝码质量 + 游码读数 托盘天平 称量 砝码 游码 螺母 误差 累积法"><div class="pic"><img alt="" loading="lazy" src="covers/mass.webp"><span>初中物理</span></div><div class="caption"><h3>质量的测量<i aria-hidden="true">↗</i></h3><p>游码为什么要先归零？</p></div></a>
+<a class="card" href="lab.html#newton" data-type="高中物理" data-key="牛顿第二定律 高中物理 必修第一册 第四章 运动和力的关系 探究加速度与力、质量的关系 保持小车质量不变，合力加倍，加速度会怎样？ f = ma 小车 光电门 滑轮 砝码 力传感器 拉力 动力学"><div class="pic"><img alt="" loading="lazy" src="covers/newton.webp"><span>高中物理</span></div><div class="caption"><h3>牛顿第二定律<i aria-hidden="true">↗</i></h3><p>保持小车质量不变，合力加倍，加速度会怎样？</p></div></a>
+<a class="card" href="lab.html#throw" data-type="高中物理" data-key="平抛运动 高中物理 必修第二册 第五章 抛体运动 实验探究平抛运动的特点 一颗球水平抛出，一颗球自由下落，哪颗先落地？ y = ½gt² 平抛 频闪 重力 水平初速度 自由落体 分运动 轨迹"><div class="pic"><img alt="" loading="lazy" src="covers/throw.webp"><span>高中物理</span></div><div class="caption"><h3>平抛运动<i aria-hidden="true">↗</i></h3><p>一颗球水平抛出，一颗球自由下落，哪颗先落地？</p></div></a>
+<a class="card" href="lab.html#rays" data-type="初中物理" data-key="透镜的三条特殊光线 初中物理 八年级上册 第五章 透镜及其应用 透镜与光路作图 怎样用两条光线找到像？ 平行光 · 光心 · 焦点 凹透镜 凸透镜 光路 可逆 作图 激光 透镜的三条特殊光线"><div class="pic"><img alt="" loading="lazy" src="covers/rays.webp"><span>初中物理</span></div><div class="caption"><h3>透镜的三条特殊光线<i aria-hidden="true">↗</i></h3><p>怎样用两条光线找到像？</p></div></a></div>
+<div id="empty" hidden>没找到对应实验。<button>清除筛选</button></div>
+</section>
+<aside><div><h2>下次想做什么实验？</h2><p>说说你和孩子遇到的难题，或是课堂上想演示的现象。</p></div><button class="feedback primary">告诉我们 →</button></aside>
+</main>
+<footer class="wrap">知象实验室　·　收藏和实验记录保存在当前浏览器中。<a href="https://github.com/Liu-1233/zhixiang-lab">GitHub ↗</a></footer>
+<dialog aria-labelledby="feedbackTitle">
+<form method="dialog"><button class="close" aria-label="关闭">×</button><h2 id="feedbackTitle">说说这次体验</h2>
+<label>你的身份<select id="role"><option>家长</option><option>学生</option><option>老师</option><option>其他</option></select></label>
+<label>体验的实验<select id="lesson"><option>首页并联小实验</option><option>电路工坊</option><option>光的偏振</option><option>杠杆的平衡条件</option><option>勾股定理拼图</option><option>凸透镜成像规律</option><option>向心力演示器</option><option>小船过河</option><option>用平面截圆锥</option><option>质量的测量</option><option>牛顿第二定律</option><option>平抛运动</option><option>透镜的三条特殊光线</option><option>其他</option></select></label>
+<label>有什么想法？<textarea maxlength="400" rows="4" placeholder="哪一步没看懂？还想试什么？"></textarea></label>
+<p>复制后发给邀请你的人，也可以登录 GitHub 公开留言。请勿填写姓名、学校、联系方式等个人信息。</p>
+<div class="actions"><button class="primary" id="copy" type="button">复制反馈</button><a id="issue" href="https://github.com/Liu-1233/zhixiang-lab/issues/new" target="_blank" rel="noopener noreferrer">GitHub 公开留言 ↗</a></div><output role="status"></output>
+</form>
+</dialog>
+</body>
+</html>
